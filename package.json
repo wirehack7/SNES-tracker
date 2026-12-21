@@ -16,7 +16,7 @@
     "@mediabunny/mp3-encoder": "1.65.2",
     "@types/node": "^24.19.5",
     "@vitest/coverage-v8": "^5.0.5",
-    "marked": "^18.4.1",
+    "marked": "^18.4.2",
     "mediabunny": "1.65.2",
     "playwright": "1.65.2",
     "typescript": "^7.0.2",
